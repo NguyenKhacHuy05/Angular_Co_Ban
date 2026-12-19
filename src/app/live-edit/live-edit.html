@@ -1,0 +1,20 @@
+<div class="SelectName">
+  <input type="text" [(ngModel)]="username">
+  <p>Xin chào, {{username}}.</p>
+  <button (click)="nameDel()">Xoá tên</button>
+</div>
+<div class="SelectRole">
+  <label for="role">Vui lòng chọn vai trò</label>
+    <button (click)="selectAdmin()">Quản trị viên</button>
+    <button (click)="selectEditor()">Biên tập viên</button>
+    <button (click)="selectGuest()">Khách</button>
+  @if(role == "admin"){
+    <p>Chào quản trị viên, bạn có toàn quyền hệ thống.</p>
+  }
+  @else if (role == "editor") {
+    <p>Chào biên tập viên, bạn có quyền chỉnh sửa bài viết.</p>
+  }
+  @else {
+    <p>Chào khách, vui lòng đăng nhập.</p>
+  }
+</div>

@@ -1,0 +1,39 @@
+<p>Sản phẩm</p>
+<input type="text" [(ngModel)]="productName">
+<input type="number" [(ngModel)]="productPrice">
+<button (click)="addProduct()">Thêm sản phẩm</button>
+<table class="product-table">
+  <thead>
+    <tr>
+      <th>STT</th>
+      <th>ID</th>
+      <th>Tên sản phẩm</th>
+      <th>Giá</th>
+      <th>Trạng thái</th>
+      <th>Thao tác</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (item of products(); track item.id){
+      <tr>
+        <td>{{$index + 1}}</td>
+        <td>{{item.id}}</td>
+        <td>{{item.name}}</td>
+        <td>{{item.price}}</td>
+        <td>{{item.inStock ? 'Còn hàng' : 'Hết hàng'}}</td>
+        <td>
+          <button (click)="editProduct(item.id)">Sửa</button>
+          <button (click)="delProduct(item.id)">Xóa</button>
+        </td>
+      </tr>
+    } @empty {
+      <tr>
+        <td colspan="6">
+          Hiện tại không có sản phẩm nào trong danh sách!
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
+<button (click)="delAll()">Xoá tất cả</button>

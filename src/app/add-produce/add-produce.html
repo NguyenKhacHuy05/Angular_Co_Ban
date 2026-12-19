@@ -1,0 +1,22 @@
+<h1>THÊM SẢN PHẨM</h1>
+<div class="row">
+  <p>URL Image: </p>
+    <input [(ngModel)]="urlImg" type="text">
+</div>
+<div class="row">
+  <p>Tên sản phẩm: </p>
+  <input [(ngModel)]="name" type="text">
+</div>
+<div class="row">
+  <p>Giá bán: </p>
+  <input [(ngModel)]="price" type="number">
+</div>
+<div class="row">
+  <p>Số lượng: </p>
+  <input [(ngModel)]="count" type="number">
+</div>
+<div class="row">
+  <p>Trạng thái: </p>
+  <input [(ngModel)]="status" type="checkbox">
+</div>
+<button (click)="addProduct()">Thêm</button>

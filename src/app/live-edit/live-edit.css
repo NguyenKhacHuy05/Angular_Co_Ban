@@ -1,0 +1,160 @@
+/* ===== Thiết lập chung ===== */
+:host {
+  display: block;
+  max-width: 600px;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* ==================================================
+   PHẦN NHẬP TÊN - SelectName
+   ================================================== */
+
+.SelectName {
+  padding: 20px;
+  margin-bottom: 20px;
+
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Ô nhập tên */
+.SelectName input {
+  width: 100%;
+  padding: 10px 12px;
+  box-sizing: border-box;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  font-size: 16px;
+  outline: none;
+}
+
+/* Khi click vào ô nhập */
+.SelectName input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.25);
+}
+
+/* Lời chào */
+.SelectName p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+/* Nút Xóa tên */
+.SelectName button {
+  padding: 9px 18px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #dc3545;
+  color: white;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.SelectName button:hover {
+  background-color: #b02a37;
+}
+
+.SelectName button:active {
+  transform: scale(0.97);
+}
+
+
+/* ==================================================
+   PHẦN CHỌN VAI TRÒ - SelectRole
+   ================================================== */
+
+.SelectRole {
+  padding: 20px;
+
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Label */
+.SelectRole label {
+  display: block;
+  margin-bottom: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Các nút chọn vai trò */
+.SelectRole button {
+  padding: 9px 16px;
+  margin: 0 6px 10px 0;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #007bff;
+  color: white;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.SelectRole button:hover {
+  background-color: #0056b3;
+}
+
+.SelectRole button:active {
+  transform: scale(0.97);
+}
+
+
+/* ==================================================
+   THÔNG BÁO VAI TRÒ
+   ================================================== */
+
+.SelectRole p {
+  margin-top: 15px;
+  padding: 12px;
+
+  border: 1px solid #ffc107;
+  border-radius: 6px;
+
+  background-color: #fff3cd;
+  color: #212529;
+
+  font-size: 15px;
+}
+
+
+/* ==================================================
+   RESPONSIVE - ĐIỆN THOẠI
+   ================================================== */
+
+@media (max-width: 600px) {
+
+  :host {
+    margin: 20px 15px;
+  }
+
+  .SelectName,
+  .SelectRole {
+    padding: 15px;
+  }
+
+  .SelectRole button {
+    width: 100%;
+    margin-right: 0;
+  }
+}

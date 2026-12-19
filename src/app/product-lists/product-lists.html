@@ -1,0 +1,31 @@
+<div class="product-grid">
+  @for(item of products_filter(); track item.id){
+    <div class="product-card">
+      <img [src]="item.urlImg">
+      <div class="row">
+        <p>Tên sản phẩm: </p>
+        <h3>{{item.name}}</h3>
+      </div>
+      <div class="row">
+        <p>Giá bán: </p>
+        <p>{{item.price}}</p>
+      </div>
+      <div class="row">
+        <p>Số lượng: </p>
+        <p>{{item.count}}</p>
+      </div>
+      @if (item.status == false) {
+        <p>Sản phẩm ngừng kinh doanh.</p>
+      }
+      <div class="row">
+        <button (click)="editProduct(item)">Sửa</button>
+        <button (click)="delProduct(item.id)">Xoá</button>
+      </div>
+    </div>
+  }
+  @if ((pages() * 5) < 20) {
+    <div class="view">
+      <button (click)="morePages()">Xem thêm</button>
+    </div>
+  }
+</div>

@@ -1,0 +1,14 @@
+<div>
+
+</div>
+<p>Giá trị hiện tại: {{count()}}</p>
+<div class="button">
+  <button [disabled]="count() <= 0" (click)="decrement()">Giảm</button>
+  <button (click)="reset()">Reset</button>
+  <button [disabled]="count() >= 10" (click)="increment()">Tăng</button>
+</div>
+@if (count() == 10){
+  <div class="warning">Giá trị lớn nhất không vượt quá 10!!!</div>
+}@else if (count() == 0) {
+  <div class="warning">Giá trị thấp nhất không nhỏ hơn 0!!!</div>
+}

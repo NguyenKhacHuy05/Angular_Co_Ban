@@ -1,0 +1,22 @@
+<h1>SỬA SẢN PHẨM</h1>
+<div class="row">
+  <p>URL Image: </p>
+    <input [(ngModel)]="editProduct().urlImg" type="text">
+</div>
+<div class="row">
+  <p>Tên sản phẩm: </p>
+  <input [(ngModel)]="editProduct().name" type="text">
+</div>
+<div class="row">
+  <p>Giá bán: </p>
+  <input [(ngModel)]="editProduct().price" type="number">
+</div>
+<div class="row">
+  <p>Số lượng: </p>
+  <input [(ngModel)]="editProduct().count" type="number">
+</div>
+<div class="row">
+  <p>Trạng thái: </p>
+  <input [(ngModel)]="editProduct().status" type="checkbox">
+</div>
+<button (click)="handleEditProduct()">Sửa</button>

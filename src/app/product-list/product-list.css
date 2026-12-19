@@ -1,0 +1,272 @@
+/* ================================
+   CÀI ĐẶT CHUNG
+================================ */
+
+:host {
+  display: block;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   TIÊU ĐỀ
+================================ */
+
+p {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+/* ================================
+   Ô NHẬP SẢN PHẨM
+================================ */
+
+input {
+  width: 250px;
+  padding: 10px 12px;
+  margin-right: 10px;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+
+/* ================================
+   BUTTON CHUNG
+================================ */
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+
+/* ================================
+   NÚT THÊM SẢN PHẨM
+================================ */
+
+input + input + button {
+  background-color: #198754;
+  color: white;
+}
+
+
+/* ================================
+   BẢNG SẢN PHẨM
+================================ */
+
+.product-table {
+  width: 100%;
+  margin-top: 30px;
+
+  border-collapse: collapse;
+
+  background-color: white;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Tiêu đề bảng */
+
+.product-table thead {
+  background-color: #007bff;
+  color: white;
+}
+
+.product-table th {
+  padding: 13px 10px;
+
+  border: 1px solid #ddd;
+
+  font-size: 15px;
+  text-align: center;
+}
+
+
+/* Nội dung bảng */
+
+.product-table td {
+  padding: 12px 10px;
+
+  border: 1px solid #ddd;
+
+  font-size: 14px;
+  text-align: center;
+}
+
+
+/* Hiệu ứng khi di chuột */
+
+.product-table tbody tr:hover {
+  background-color: #f5f9ff;
+}
+
+
+/* ================================
+   NÚT SỬA
+================================ */
+
+.product-table button:first-child {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+
+/* ================================
+   NÚT XÓA
+================================ */
+
+.product-table button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+
+/* ================================
+   THÔNG BÁO KHÔNG CÓ SẢN PHẨM
+================================ */
+
+.product-table td[colspan="6"] {
+  padding: 25px;
+
+  background-color: #fff3cd;
+
+  color: #856404;
+
+  font-style: italic;
+}
+
+
+/* ================================
+   NÚT XÓA TẤT CẢ
+================================ */
+
+.product-table + button {
+  display: block;
+
+  margin: 20px 5px 0 auto;
+
+  background-color: #dc3545;
+  color: white;
+
+  font-weight: bold;
+}
+
+.product-table + button:hover {
+  background-color: #b02a37;
+}
+
+
+/* ================================
+   RESPONSIVE - TABLET
+================================ */
+
+@media (max-width: 768px) {
+
+  :host {
+    margin: 25px auto;
+    padding: 0 15px;
+  }
+
+  input {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  input + input + button {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .product-table {
+    font-size: 13px;
+  }
+
+  .product-table th,
+  .product-table td {
+    padding: 8px 5px;
+  }
+}
+
+
+/* ================================
+   RESPONSIVE - ĐIỆN THOẠI
+================================ */
+
+@media (max-width: 600px) {
+
+  p {
+    font-size: 24px;
+  }
+
+  /*
+    Cho phép bảng cuộn ngang
+    thay vì làm vỡ giao diện
+  */
+
+  .product-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .product-table th,
+  .product-table td {
+    min-width: 90px;
+  }
+
+  .product-table th:nth-child(1),
+  .product-table td:nth-child(1) {
+    min-width: 50px;
+  }
+
+  .product-table th:nth-child(2),
+  .product-table td:nth-child(2) {
+    min-width: 80px;
+  }
+
+  .product-table th:nth-child(3),
+  .product-table td:nth-child(3) {
+    min-width: 160px;
+  }
+
+  .product-table th:nth-child(6),
+  .product-table td:nth-child(6) {
+    min-width: 150px;
+  }
+}

@@ -1,0 +1,29 @@
+<div class="menu-bar">
+  <div class="search-section">
+    <h3 class="section-title">Tìm kiếm</h3>
+    <input type="text" class="search-input" [(ngModel)]="search" (ngModelChange)="onSearch()" placeholder="Nhập tên sản phẩm...">
+  </div>
+
+  <div class="filter-section">
+    <h3 class="section-title">Bộ lọc</h3>
+
+    <div class="price-group">
+      <span class="filter-label">Giá:</span>
+      <div class="input-box">
+        <span>Từ</span>
+        <input type="number" class="price-input" [(ngModel)]="startPrice" (ngModelChange)="onStartPrice()" placeholder="0">
+      </div>
+      <div class="input-box">
+        <span>Đến</span>
+        <input type="number" class="price-input" [(ngModel)]="toPrice" (ngModelChange)="onToPrice()" placeholder="0">
+      </div>
+    </div>
+
+    <div class="status-group">
+      <label for="status" class="checkbox-label">
+        <input type="checkbox" [(ngModel)]="status" id="status" (ngModelChange)="onStatus()">
+        <span>Đang bán</span>
+      </label>
+    </div>
+  </div>
+</div>

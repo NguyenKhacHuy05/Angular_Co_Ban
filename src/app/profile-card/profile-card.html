@@ -1,0 +1,26 @@
+
+<div class="card">
+    <div class="cover"></div>
+    <img
+        [src]="avatarUrl()"
+        [alt]="name"
+        class="avatar">
+    <div class="content">
+        <h2>{{ name }}</h2>
+        <p class="age">
+            {{ age() }} tuổi
+        </p>
+        <p class="email">
+            {{ email() }}
+        </p>
+        <span
+            class="status"
+            [class.online]="isActive() === 'True'"
+            [class.offline]="isActive() === 'False'">
+            <i class="fa-solid fa-circle"></i>
+            {{ isActive() === 'True'
+                ? 'Đang hoạt động'
+                : 'Không hoạt động' }}
+        </span>
+    </div>
+</div>

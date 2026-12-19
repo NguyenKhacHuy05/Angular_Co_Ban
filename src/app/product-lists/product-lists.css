@@ -1,0 +1,45 @@
+.product-grid {
+  display: grid;
+  /* Chia 5 cột có độ rộng bằng nhau */
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px; /* Khoảng cách giữa các sản phẩm */
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+.row{
+  display: flex;
+  justify-content: center;
+}
+
+/* Hỗ trợ responsive trên màn hình nhỏ */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 cột cho tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr); /* 1 cột cho điện thoại */
+  }
+}
+img{
+  max-width: 200px;
+  max-height: 200px;
+}
+.row button{
+  margin: 10px;
+  border: 5px black;
+  padding: 10px;
+}
+.view{
+  justify-content: center;
+}
+.view button{
+  padding: 10px;
+}

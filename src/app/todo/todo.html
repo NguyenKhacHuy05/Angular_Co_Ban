@@ -1,0 +1,33 @@
+<div>
+  <p>Công việc cần làm:</p>
+  <input [(ngModel)]="job" type="text">
+  <button (click)="addJob()">Thêm/Sửa</button>
+</div>
+<table class="TodoTable">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of todoJob(); track item.id){
+      <tr>
+        <td>{{$index + 1}}</td>
+        <td>{{item.jobName}}</td>
+        <td>
+          @if (item.status){
+            <button (click)="changeStatus(item.id)">TT:✅</button>
+          }@else {
+            <button (click)="changeStatus(item.id)">TT:❌</button>
+          }
+        </td>
+        <td>
+          <button (click)="editJob(item.id)">Sửa</button>
+          <button (click)="delJob(item.id)">Xóa</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
